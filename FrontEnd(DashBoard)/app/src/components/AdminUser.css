@@ -1,0 +1,228 @@
+.admin-user-page {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.admin-user-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-bottom: 24px;
+  border-bottom: 3px solid #e2e8f0;
+}
+
+.admin-user-kicker {
+  margin: 0 0 8px 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #718096;
+  font-weight: 700;
+}
+
+.admin-user-title {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 900;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.6px;
+}
+
+.admin-user-subtitle {
+  margin: 6px 0 0 0;
+  font-size: 14px;
+  color: #718096;
+  font-weight: 600;
+}
+
+.admin-user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.admin-user-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-user-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+}
+
+.admin-user-card-wide {
+  grid-column: 1 / -1;
+}
+
+.admin-user-card-title {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #2d3748;
+}
+
+.admin-user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.admin-user-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #ffffff;
+  box-shadow: 0 6px 14px rgba(102, 126, 234, 0.3);
+}
+
+.admin-user-name {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #2d3748;
+}
+
+.admin-user-role {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #718096;
+  font-weight: 600;
+}
+
+.admin-user-meta {
+  display: grid;
+  gap: 12px;
+}
+
+.admin-user-meta span {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #718096;
+  font-weight: 700;
+}
+
+.admin-user-meta p {
+  margin: 4px 0 0 0;
+  font-size: 13px;
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.admin-user-post-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.admin-user-post-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-user-post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.admin-user-post-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #718096;
+  font-weight: 700;
+}
+
+.admin-user-post-category {
+  background: rgba(102, 126, 234, 0.12);
+  color: #5a67d8;
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+.admin-user-post-date {
+  color: #a0aec0;
+}
+
+.admin-user-post-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #2d3748;
+}
+
+.admin-user-post-excerpt {
+  margin: 0;
+  font-size: 13px;
+  color: #4a5568;
+  line-height: 1.5;
+}
+
+.admin-user-post-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-user-post-author {
+  font-size: 12px;
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.admin-user-post-action {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(102, 126, 234, 0.25);
+}
+
+.admin-user-post-action:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(102, 126, 234, 0.35);
+}
+
+@media (max-width: 768px) {
+  .admin-user-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .admin-user-card {
+    padding: 18px;
+  }
+}
